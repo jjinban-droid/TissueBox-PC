@@ -2,9 +2,25 @@
 
 # TissueBox PC
 
-TissueBox is a Windows app for organizing and browsing the videos you keep on your PC or NAS. Browse by cover art, hover to preview a clip, or use storyboards and bookmarks to find a scene you want to revisit.
+**Your videos, easy to browse again.**
 
-**[Download the latest release](https://github.com/jjinban-droid/TissueBox-PC/releases/latest)** · [Report a bug or request a feature](https://github.com/jjinban-droid/TissueBox-PC/issues)
+TissueBox brings videos from your PC and NAS into one browsable Windows library. Pick something to watch by its cover, scan a storyboard for a scene, and bookmark the moments you want to come back to.
+
+**[Download for Windows](https://github.com/jjinban-droid/TissueBox-PC/releases/latest)** · [Report a bug or request a feature](https://github.com/jjinban-droid/TissueBox-PC/issues)
+
+Windows x64 · Free for libraries of up to 100 videos
+
+![TissueBox library showing eight sample videos in a cover grid](../assets/library.webp)
+
+Browse your collection by cover, filter it by group or tag, and hover for a quick preview.
+
+## Find the scene you’re looking for
+
+![Find the scene you’re looking for](../assets/storyboard.webp)
+
+Scan frames from across a video, then keep your favorite moments handy with scene bookmarks.
+
+_Screenshots show the app with a sample library._
 
 ## What you can do
 
@@ -27,6 +43,10 @@ TissueBox is a Windows app for organizing and browsing the videos you keep on yo
 A fresh installation starts with an empty library. The installer contains no sample catalog or videos.
 
 ## Recommendation packs, mobile sync, and backups
+
+![Taste Sharing showing three titles selected for a recommendation pack](../assets/recommendations.webp)
+
+Handpick a few titles and bundle them into a recommendation pack. Here, three titles from the demo library are ready to share.
 
 - **Recommendation packs** can include title information and any saved covers, animated previews, and storyboards. Original videos, notes, and scene bookmarks are excluded. To open a `.tmpack` file someone sent you, drop it onto the library list or import it from **Taste Sharing**, then add it as a group.
 - **Mobile sync** exports a catalog for the mobile app through your NAS. Run the sync on your PC, then refresh the list in the mobile app.

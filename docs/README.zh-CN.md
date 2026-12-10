@@ -2,9 +2,25 @@
 
 # TissueBox PC
 
-TissueBox 是一款 Windows 视频管理工具，可以把电脑和 NAS 上的视频整理到同一个媒体库。你可以通过封面浏览收藏，将鼠标悬停在缩略图上预览内容，也可以用分镜图或场景书签快速找到想看的片段。
+**电脑和 NAS 里收藏的视频，打开就能翻看。**
 
-**[下载最新版](https://github.com/jjinban-droid/TissueBox-PC/releases/latest)** · [提交问题或功能建议](https://github.com/jjinban-droid/TissueBox-PC/issues)
+TissueBox 是一款 Windows 视频管理工具。想找点东西看，可以先翻封面；想回看某个片段，可以通过分镜图快速定位，再把喜欢的场景存成书签。
+
+**[免费下载 Windows 版](https://github.com/jjinban-droid/TissueBox-PC/releases/latest)** · [提交问题或功能建议](https://github.com/jjinban-droid/TissueBox-PC/issues)
+
+Windows x64 · 免费版最多可添加 100 个视频
+
+![以封面网格展示八个示例视频的媒体库界面](../assets/library.webp)
+
+按封面浏览收藏，也可以按分组或标签筛选。把鼠标移到封面上，就能快速预览。
+
+## 快速找到想看的片段
+
+![快速找到想看的片段](../assets/storyboard.webp)
+
+在分镜图中浏览视频各个时间点的画面，把想反复观看的片段存成场景书签。
+
+_截图使用示例媒体库拍摄。_
 
 ## 主要功能
 
@@ -27,6 +43,10 @@ TissueBox 是一款 Windows 视频管理工具，可以把电脑和 NAS 上的�
 全新安装后，媒体库初始为空。安装包未附带示例媒体库或视频。
 
 ## 推荐包、移动端同步与备份
+
+![推荐包界面中已选中的三个条目](../assets/recommendations.webp)
+
+挑几部喜欢的视频，整理成一个推荐包。图中展示的是从示例媒体库中选中三个条目的效果。
 
 - **推荐包**可以包含条目信息，以及已保存的封面、动态预览和分镜图。原始视频、备注和场景书签不会随包分享。收到 `.tmpack` 文件后，可将它拖入媒体库列表，也可在推荐包界面导入，然后添加为一个分组。
 - **移动端同步**通过 NAS 导出供移动端浏览的媒体列表。先在电脑端执行同步，再到移动端应用里刷新列表。
