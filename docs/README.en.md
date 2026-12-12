@@ -1,5 +1,7 @@
 [한국어](../README.md) · **English** · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
 
+[English screenshots](screenshots-en.md)
+
 # TissueBox PC
 
 **Your videos, easy to browse again.**

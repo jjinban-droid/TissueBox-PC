@@ -1,5 +1,7 @@
 [한국어](../README.md) · [English](README.en.md) · **日本語** · [简体中文](README.zh-CN.md)
 
+[日本語のスクリーンショット](screenshots-ja.md)
+
 # TissueBox PC
 
 **PCやNASの動画を、見たいときにすぐ見つける。**

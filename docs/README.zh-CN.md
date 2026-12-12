@@ -1,5 +1,7 @@
 [한국어](../README.md) · [English](README.en.md) · [日本語](README.ja.md) · **简体中文**
 
+[简体中文截图](screenshots-zh.md)
+
 # TissueBox PC
 
 **电脑和 NAS 里收藏的视频，打开就能翻看。**
