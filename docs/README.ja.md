@@ -10,6 +10,9 @@ TissueBoxは、保存した動画をひとつのライブラリで管理でき�
 
 **[Windows版を無料でダウンロード](https://github.com/jjinban-droid/TissueBox-PC/releases/latest)** · **[GumroadでPROライセンスを購入](https://jinbanter.gumroad.com/l/jilyzo)** · [不具合報告・機能のご要望](https://github.com/jjinban-droid/TissueBox-PC/issues)
 
+**[Android 版 APK を無料ダウンロード](https://github.com/jjinban-droid/TissueBox-Mobile/releases/latest/download/Tissue-Box-Mobile.apk)** · [インストールと接続方法](https://github.com/jjinban-droid/TissueBox-Mobile/blob/main/docs/ja.md)  
+Synology NAS に同期した一覧を Android で閲覧できます。モバイル版は無料で、PRO の購入は不要です。独自の本数制限はなく、表示言語は韓国語です。
+
 Windows x64 · 無料版は動画を100本まで登録可能
 
 ![カバー画像で8本のサンプル動画を一覧できるライブラリ画面](../assets/library.webp)

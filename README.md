@@ -10,6 +10,9 @@
 
 **[Windows용 무료판 다운로드](https://github.com/jjinban-droid/TissueBox-PC/releases/latest)** · **[Gumroad에서 PRO 라이선스 구매](https://jinbanter.gumroad.com/l/jilyzo)** · [오류 제보 및 기능 제안](https://github.com/jjinban-droid/TissueBox-PC/issues)
 
+**[Android APK 무료 다운로드](https://github.com/jjinban-droid/TissueBox-Mobile/releases/latest/download/Tissue-Box-Mobile.apk)** · [설치 및 연결](https://github.com/jjinban-droid/TissueBox-Mobile)  
+Synology NAS에 동기화한 PC 목록을 Android에서 확인하세요. 모바일은 PRO 구매 없이 무료이며 별도 편수 제한이 없습니다.
+
 Windows x64 · 무료판에서 영상 최대 100편 등록
 
 ![내 영상 라이브러리를 표지로 둘러보기](assets/library.webp)

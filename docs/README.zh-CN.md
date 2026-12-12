@@ -10,6 +10,9 @@ TissueBox 是一款 Windows 视频管理工具。想找点东西看，可以先�
 
 **[免费下载 Windows 版](https://github.com/jjinban-droid/TissueBox-PC/releases/latest)** · **[在 Gumroad 购买 PRO 许可证](https://jinbanter.gumroad.com/l/jilyzo)** · [提交问题或功能建议](https://github.com/jjinban-droid/TissueBox-PC/issues)
 
+**[免费下载 Android APK](https://github.com/jjinban-droid/TissueBox-Mobile/releases/latest/download/Tissue-Box-Mobile.apk)** · [安装与连接指南](https://github.com/jjinban-droid/TissueBox-Mobile/blob/main/docs/zh.md)  
+在 Android 上浏览已同步至群晖 NAS 的影片列表。手机版免费，无需购买 PRO，不单独限制影片数量。应用界面为韩语。
+
 Windows x64 · 免费版最多可添加 100 个视频
 
 ![以封面网格展示八个示例视频的媒体库界面](../assets/library.webp)
