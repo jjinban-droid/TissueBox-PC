@@ -8,7 +8,7 @@
 
 표지를 훑으며 오늘 볼 영상을 고르고, 스토리보드로 원하는 장면을 찾고, 다시 보고 싶은 순간은 북마크로 남겨보세요. 티슈박스는 내 영상 컬렉션을 정리하고 즐기는 Windows 앱입니다.
 
-**[Windows용 무료판 다운로드](https://github.com/jjinban-droid/TissueBox-PC/releases/latest)** · [오류 제보 및 기능 제안](https://github.com/jjinban-droid/TissueBox-PC/issues)
+**[Windows용 무료판 다운로드](https://github.com/jjinban-droid/TissueBox-PC/releases/latest)** · **[Gumroad에서 PRO 라이선스 구매](https://jinbanter.gumroad.com/l/jilyzo)** · [오류 제보 및 기능 제안](https://github.com/jjinban-droid/TissueBox-PC/issues)
 
 Windows x64 · 무료판에서 영상 최대 100편 등록
 

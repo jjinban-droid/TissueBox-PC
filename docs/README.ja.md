@@ -8,7 +8,7 @@
 
 TissueBoxは、保存した動画をひとつのライブラリで管理できるWindowsアプリです。カバー画像を見ながら作品を選び、ストーリーボードで見たい場面を探し、気に入ったシーンをブックマークしておけます。
 
-**[Windows版を無料でダウンロード](https://github.com/jjinban-droid/TissueBox-PC/releases/latest)** · [不具合報告・機能のご要望](https://github.com/jjinban-droid/TissueBox-PC/issues)
+**[Windows版を無料でダウンロード](https://github.com/jjinban-droid/TissueBox-PC/releases/latest)** · **[GumroadでPROライセンスを購入](https://jinbanter.gumroad.com/l/jilyzo)** · [不具合報告・機能のご要望](https://github.com/jjinban-droid/TissueBox-PC/issues)
 
 Windows x64 · 無料版は動画を100本まで登録可能
 

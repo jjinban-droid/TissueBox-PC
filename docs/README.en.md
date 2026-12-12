@@ -8,7 +8,7 @@
 
 TissueBox brings videos from your PC and NAS into one browsable Windows library. Pick something to watch by its cover, scan a storyboard for a scene, and bookmark the moments you want to come back to.
 
-**[Download for Windows](https://github.com/jjinban-droid/TissueBox-PC/releases/latest)** · [Report a bug or request a feature](https://github.com/jjinban-droid/TissueBox-PC/issues)
+**[Download for Windows](https://github.com/jjinban-droid/TissueBox-PC/releases/latest)** · **[Buy a PRO license on Gumroad](https://jinbanter.gumroad.com/l/jilyzo)** · [Report a bug or request a feature](https://github.com/jjinban-droid/TissueBox-PC/issues)
 
 Windows x64 · Free for libraries of up to 100 videos
 

@@ -8,7 +8,7 @@
 
 TissueBox 是一款 Windows 视频管理工具。想找点东西看，可以先翻封面；想回看某个片段，可以通过分镜图快速定位，再把喜欢的场景存成书签。
 
-**[免费下载 Windows 版](https://github.com/jjinban-droid/TissueBox-PC/releases/latest)** · [提交问题或功能建议](https://github.com/jjinban-droid/TissueBox-PC/issues)
+**[免费下载 Windows 版](https://github.com/jjinban-droid/TissueBox-PC/releases/latest)** · **[在 Gumroad 购买 PRO 许可证](https://jinbanter.gumroad.com/l/jilyzo)** · [提交问题或功能建议](https://github.com/jjinban-droid/TissueBox-PC/issues)
 
 Windows x64 · 免费版最多可添加 100 个视频
 
