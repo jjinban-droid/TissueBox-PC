@@ -54,7 +54,7 @@ Handpick a few titles and bundle them into a recommendation pack. Here, three ti
 
 ## Free and Pro
 
-The free edition lets you add up to **100 videos** to your library. Activating Pro removes that limit. If you already have a key, open **Help → Activate License** in the app. The purchase link will appear here when sales open.
+The free edition lets you add up to **100 videos** to your library. Activating Pro removes that limit. If you already have a key, open **Help → Activate License** in the app. **[Buy TissueBox PC PRO on Gumroad](https://jinbanter.gumroad.com/l/jilyzo)** · A one-time purchase covers up to two Windows PCs. Your purchase code is in your Gumroad receipt.
 
 ## Support and licensing
 
