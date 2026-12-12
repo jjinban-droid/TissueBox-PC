@@ -2,6 +2,8 @@
 
 # TissueBox PC 界面预览
 
+[观看 33 秒演示](https://github.com/jjinban-droid/TissueBox-PC/releases/download/v1.100/TissueBox-PC-Demo-zh.mp4)
+
 截图来自示例媒体库。当前版本中的部分界面文字仍可能显示为英文或韩文。
 
 首发优惠截至 2026 年 12 月 31 日（韩国标准时间）。自 2027 年 1 月 1 日起恢复原价 14.99 美元。

@@ -2,6 +2,8 @@
 
 # 티슈박스 PC 화면 미리보기
 
+[33초 사용 영상](https://github.com/jjinban-droid/TissueBox-PC/releases/download/v1.100/TissueBox-PC-Demo-ko.mp4)
+
 데모 라이브러리로 촬영한 화면입니다.
 
 출시 특가는 2026년 12월 31일까지(한국 시간) 적용됩니다. 2027년 1월 1일부터 정가 US$14.99로 판매합니다.

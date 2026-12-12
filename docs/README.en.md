@@ -1,6 +1,6 @@
 [한국어](../README.md) · **English** · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
 
-[English screenshots](screenshots-en.md)
+[English screenshots](screenshots-en.md) · [Watch the 33-second demo](https://github.com/jjinban-droid/TissueBox-PC/releases/download/v1.100/TissueBox-PC-Demo-en.mp4)
 
 # TissueBox PC
 
