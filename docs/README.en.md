@@ -10,7 +10,7 @@ TissueBox brings videos from your PC and NAS into one browsable Windows library.
 
 **[Download for Windows](https://github.com/jjinban-droid/TissueBox-PC/releases/latest)** · **[Buy a PRO license on Gumroad](https://jinbanter.gumroad.com/l/jilyzo)** · [Report a bug or request a feature](https://github.com/jjinban-droid/TissueBox-PC/issues)
 
-**[Download the free Android APK](https://github.com/jjinban-droid/TissueBox-Mobile/releases/latest/download/Tissue-Box-Mobile.apk)** · [Setup guide](https://github.com/jjinban-droid/TissueBox-Mobile/blob/main/docs/en.md)  
+**[Download the free Android APK](https://github.com/jjinban-droid/TissueBox-Mobile/releases/latest/download/Tissue-Box-Mobile.apk)** · **[Download the free Meta Quest 3 (VR) APK](https://github.com/jjinban-droid/TissueBox-Quest/releases/latest/download/TissueBox-Quest.apk)** · [Setup guide](https://github.com/jjinban-droid/TissueBox-Mobile/blob/main/docs/en.md)  
 Browse your synced Synology NAS library on Android. The companion app is free with no separate video limit or PRO requirement. Korean interface.
 
 Windows x64 · Free for libraries of up to 100 videos
